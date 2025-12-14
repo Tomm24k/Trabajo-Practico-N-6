@@ -1,0 +1,46 @@
+/*-----Tipografía-----*/
+@font-face {
+    font-family: "Titulo";
+    src: url(../fonts/Font_souls_Title.ttf) format('truetype');
+}
+
+@font-face {
+    font-family: "Cuerpo";
+    src: url(../fonts/Font_souls_Body.ttf) format('truetype');
+}
+
+body{
+    font-family: Cuerpo, Arial, sans-serif;
+    background-color: #cfc5c3;
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+}
+
+h1{
+    font-family: Titulo, Arial, sans-serif;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    max-width: 800px;
+}
+
+img{
+    max-height: 200px;
+    height: 100%;
+    image-rendering: pixelated;
+    object-fit:contain;
+}
+
+select{
+    font-family: Cuerpo, Arial, sans-serif;
+}
+
+.horizontal{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    height: 200px;
+}
